@@ -1,0 +1,5 @@
+README.md
+
+{{ if ne .chezmoi.os "darwin" }}
+.paths/macos # only manage ~/.paths/macos on macos machines
+{{ end }}

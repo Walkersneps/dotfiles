@@ -1,0 +1,9 @@
+# github.com/Walkersneps/dotfiles
+
+Walter's dotfiles, managed with [`chezmoi`](https://github.com/twpayne/chezmoi).
+
+Install them with:
+
+```console
+$ chezmoi init Walkersneps
+```

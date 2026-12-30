@@ -1,6 +1,6 @@
 
 {{- if eq .chezmoi.os "linux" }}
-source $HOME/.shells-setup/linux-profile
+source $HOME/.shells-setup/linux/zprofile
 {{- else if eq .chezmoi.os "darwin"}}
-source $HOME/.shells-setup/macos-profile
+source $HOME/.shells-setup/macos/zprofile
 {{- end }}

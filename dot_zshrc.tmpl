@@ -114,9 +114,9 @@ source $ZSH/oh-my-zsh.sh
 
 
 {{- if eq .chezmoi.os "linux" }}
-source $HOME/.shells-setup/linux-rc
+source $HOME/.shells-setup/linux/zshrc
 {{- else if eq .chezmoi.os "darwin"}}
-source $HOME/.shells-setup/macos-rc
+source $HOME/.shells-setup/macos/zshrc
 {{- end }}
 
 # Autocomplete on new executables
